@@ -1,0 +1,11 @@
+import { Router } from "express";
+import { health, getPlots, getPlot, getLayers, getAnalysis, getSingleAnalysis, getCrops } from "../controllers/gisController.js";
+const router = Router();
+router.get("/health", health);
+router.get("/plots", getPlots);
+router.get("/plots/:id", getPlot);
+router.get("/layers", getLayers);
+router.get("/crops", getCrops);
+router.get("/analysis", getAnalysis);
+router.get("/analysis/:id", getSingleAnalysis);
+export default router;
