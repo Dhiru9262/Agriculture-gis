@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Agricultural Land Suitability Analysis (MERN + GIS)
 
 A runnable full-stack GIS demonstration built with React, Leaflet, Express, MongoDB (optional persistence), GeoJSON and Turf.js.
@@ -63,3 +64,6 @@ Suitability classes:
 - Below 40: Not suitable
 
 For real-world use, replace sample data with authoritative local soil, climate, elevation, land-cover and water datasets, validate crop thresholds with agronomists, and use an appropriate projected coordinate system for distance/area analysis.
+=======
+# Agriculture-gis
+>>>>>>> 9e2c037aaa0b9923af4e562f413dd8b7d283fdcb
